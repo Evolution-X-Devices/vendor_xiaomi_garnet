@@ -1931,19 +1931,14 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.quickcamera@1.0-service \
     ims_rtp_daemon \
     imsdaemon \
-    init.class_main \
     init.crda \
     init.kernel.post_boot-parrot \
     init.kernel.post_boot \
     init.mdm \
-    init.qcom.class_core \
     init.qcom.coex \
-    init.qcom.early_boot \
     init.qcom.efs.sync \
-    init.qcom.post_boot \
     init.qcom.sdio \
     init.qcom.sensors \
-    init.qcom \
     init.qti.kernel.debug-parrot \
     init.qti.kernel.debug \
     init.qti.kernel.early_debug-parrot \
