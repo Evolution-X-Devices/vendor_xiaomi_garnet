@@ -32237,22 +32237,6 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.kernel.post_boot-parrot",
-    owner: "xiaomi",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-parrot.sh",
-    filename: "init.kernel.post_boot-parrot.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.kernel.post_boot",
-    owner: "xiaomi",
-    src: "proprietary/vendor/bin/init.kernel.post_boot.sh",
-    filename: "init.kernel.post_boot.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.mdm",
     owner: "xiaomi",
     src: "proprietary/vendor/bin/init.mdm.sh",
@@ -32325,14 +32309,6 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.qti.kernel",
-    owner: "xiaomi",
-    src: "proprietary/vendor/bin/init.qti.kernel.sh",
-    filename: "init.qti.kernel.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.qti.media",
     owner: "xiaomi",
     src: "proprietary/vendor/bin/init.qti.media.sh",
@@ -32353,14 +32329,6 @@ sh_binary {
     owner: "xiaomi",
     src: "proprietary/vendor/bin/init.qti.touch_boot.sh",
     filename: "init.qti.touch_boot.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qti.write",
-    owner: "xiaomi",
-    src: "proprietary/vendor/bin/init.qti.write.sh",
-    filename: "init.qti.write.sh",
     soc_specific: true,
 }
 
@@ -33923,14 +33891,6 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "vendor_modprobe",
-    owner: "xiaomi",
-    src: "proprietary/vendor/bin/vendor_modprobe.sh",
-    filename: "vendor_modprobe.sh",
     soc_specific: true,
 }
 

@@ -507,7 +507,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/garnet/proprietary/vendor/etc/init/hw/init.batterysecret.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.batterysecret.rc \
     vendor/xiaomi/garnet/proprietary/vendor/etc/init/hw/init.mi_thermald.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mi_thermald.rc \
     vendor/xiaomi/garnet/proprietary/vendor/etc/init/hw/init.qcom.factory.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.qcom.factory.rc \
-    vendor/xiaomi/garnet/proprietary/vendor/etc/init/hw/init.qti.kernel.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.qti.kernel.rc \
     vendor/xiaomi/garnet/proprietary/vendor/etc/init/hw/init.qti.kernel.test.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.qti.kernel.test.rc \
     vendor/xiaomi/garnet/proprietary/vendor/etc/init/hw/init.qti.ufs.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.qti.ufs.rc \
     vendor/xiaomi/garnet/proprietary/vendor/etc/init/ims_rtp_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ims_rtp_daemon.rc \
@@ -1932,8 +1931,6 @@ PRODUCT_PACKAGES += \
     ims_rtp_daemon \
     imsdaemon \
     init.crda \
-    init.kernel.post_boot-parrot \
-    init.kernel.post_boot \
     init.mdm \
     init.qcom.coex \
     init.qcom.efs.sync \
@@ -1943,11 +1940,9 @@ PRODUCT_PACKAGES += \
     init.qti.kernel.debug \
     init.qti.kernel.early_debug-parrot \
     init.qti.kernel.early_debug \
-    init.qti.kernel \
     init.qti.media \
     init.qti.qcv \
     init.qti.touch_boot \
-    init.qti.write \
     irsc_util \
     ks \
     loc_launcher \
@@ -2001,7 +1996,6 @@ PRODUCT_PACKAGES += \
     vendor.dpmd \
     vendor.qti.hardware.soter@1.0-provision \
     vendor.qti.qspmhal@1.0-service \
-    vendor_modprobe \
     vmmgr \
     xtra-daemon \
     xtwifi-client \
